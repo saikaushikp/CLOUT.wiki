@@ -10,6 +10,10 @@ Clout is also a research tool for **multi-agent systems**. One PyTorch engine ru
 thousands of games on a GPU. We used it to test campaigns against theory: opinion dynamics, contagion, optimisation,
 and epistemic and temporal logic.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saikaushhikp/CLOUT/main/slides/assets/network-title.png" width="420" alt="A 1,000-voter Clout electorate: four regions of voters, coloured by region">
+</p>
+
 ---
 
 ## Start here
