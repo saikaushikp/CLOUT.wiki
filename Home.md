@@ -22,8 +22,8 @@ and epistemic and temporal logic.
 |---|---|
 | **Play the game** | [How to Play](https://github.com/saikaushhikp/CLOUT/blob/main/HOW_TO_PLAY.md) |
 | **Install and run it** | [README: Quick start](https://github.com/saikaushhikp/CLOUT#quick-start) |
-| **Understand the model** | [Project report (PDF)](reports/DumbocracyReport.pdf) |
-| **View the presentation** | [Project slides (PDF)](slides/out/DumbocracySlides_Project-CLOUT.pdf) |
+| **Understand the model** | [Project report (PDF)](https://github.com/saikaushhikp/CLOUT/blob/main/reports/DumbocracyReport.pdf) |
+| **View the presentation** | [Project slides (PDF)](https://github.com/saikaushhikp/CLOUT/blob/main/slides/out/DumbocracySlides_Project-CLOUT.pdf) |
 | **Use the engine from Python** | [README: Using the engine](https://github.com/saikaushhikp/CLOUT#using-the-engine-from-python) |
 | **Contribute** | [Contributing guide](https://github.com/saikaushhikp/CLOUT/blob/main/CONTRIBUTING.md) |
 
