@@ -10,10 +10,6 @@ Clout is also a research tool for **multi-agent systems**. One PyTorch engine ru
 thousands of games on a GPU. We used it to test campaigns against theory: opinion dynamics, contagion, optimisation,
 and epistemic and temporal logic.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/saikaushhikp/CLOUT/main/slides/assets/network-title.png" width="420" alt="A 1,000-voter Clout electorate: four regions of voters, coloured by region">
-</p>
-
 ---
 
 ## Start here
@@ -22,8 +18,8 @@ and epistemic and temporal logic.
 |---|---|
 | **Play the game** | [How to Play](https://github.com/saikaushhikp/CLOUT/blob/main/HOW_TO_PLAY.md) |
 | **Install and run it** | [README: Quick start](https://github.com/saikaushhikp/CLOUT#quick-start) |
-| **Understand the model** | [Project report (PDF)](https://github.com/saikaushhikp/CLOUT/blob/main/reports/v3/latex/main.pdf) |
-| **See the experiments** | [Experiment record](https://github.com/saikaushhikp/CLOUT/blob/main/reports/v3/report.md) |
+| **Understand the model** | [Project report (PDF)](reports/DumbocracyReport.pdf) |
+| **View the presentation** | [Project slides (PDF)](slides/out/DumbocracySlides_Project-CLOUT.pdf) |
 | **Use the engine from Python** | [README: Using the engine](https://github.com/saikaushhikp/CLOUT#using-the-engine-from-python) |
 | **Contribute** | [Contributing guide](https://github.com/saikaushhikp/CLOUT/blob/main/CONTRIBUTING.md) |
 
