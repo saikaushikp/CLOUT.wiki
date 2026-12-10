@@ -11,7 +11,7 @@ thousands of games on a GPU. We used it to test campaigns against theory: opinio
 and epistemic and temporal logic.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/saikaushhikp/CLOUT/main/slides/assets/network-title.png" width="420" alt="A 1,000-voter Clout electorate: four regions of voters, coloured by region">
+  <img src="https://raw.githubusercontent.com/saikaushikp/CLOUT/main/slides/assets/network-title.png" width="420" alt="A 1,000-voter Clout electorate: four regions of voters, coloured by region">
 </p>
 
 ---
@@ -20,19 +20,19 @@ and epistemic and temporal logic.
 
 | I want to… | Go to |
 |---|---|
-| **Play the game** | [How to Play](https://github.com/saikaushhikp/CLOUT/blob/main/HOW_TO_PLAY.md) |
-| **Install and run it** | [README: Quick start](https://github.com/saikaushhikp/CLOUT#quick-start) |
-| **Understand the model** | [Project report (PDF)](https://github.com/saikaushhikp/CLOUT/blob/main/reports/DumbocracyReport.pdf) |
-| **View the presentation** | [Project slides (PDF)](https://github.com/saikaushhikp/CLOUT/blob/main/slides/out/DumbocracySlides_Project-CLOUT.pdf) |
-| **Use the engine from Python** | [README: Using the engine](https://github.com/saikaushhikp/CLOUT#using-the-engine-from-python) |
-| **Contribute** | [Contributing guide](https://github.com/saikaushhikp/CLOUT/blob/main/CONTRIBUTING.md) |
+| **Play the game** | [How to Play](https://github.com/saikaushikp/CLOUT/blob/main/HOW_TO_PLAY.md) |
+| **Install and run it** | [README: Quick start](https://github.com/saikaushikp/CLOUT#quick-start) |
+| **Understand the model** | [Project report (PDF)](https://github.com/saikaushikp/CLOUT/blob/main/reports/DumbocracyReport.pdf) |
+| **View the presentation** | [Project slides (PDF)](https://github.com/saikaushikp/CLOUT/blob/main/slides/out/DumbocracySlides_Project-CLOUT.pdf) |
+| **Use the engine from Python** | [README: Using the engine](https://github.com/saikaushikp/CLOUT#using-the-engine-from-python) |
+| **Contribute** | [Contributing guide](https://github.com/saikaushikp/CLOUT/blob/main/CONTRIBUTING.md) |
 
 ---
 
 ## Play in 60 seconds
 
 ```bash
-git clone https://github.com/saikaushhikp/CLOUT.git && cd CLOUT
+git clone https://github.com/saikaushikp/CLOUT.git && cd CLOUT
 conda env create -f environment.yml && conda activate mas
 cd web && npm ci && cd ..
 scripts/run_game.sh
@@ -101,10 +101,10 @@ Yes. `scripts/advisor.py` reads your game and says what the smart player would d
 never sees hidden information.
 
 **Where are the demo games?**
-In [`Demo/`](https://github.com/saikaushhikp/CLOUT/tree/main/Demo): one scripted game you can win and one you can't.
+In [`Demo/`](https://github.com/saikaushikp/CLOUT/tree/main/Demo): one scripted game you can win and one you can't.
 
 **Something broke.**
-Open an [issue](https://github.com/saikaushhikp/CLOUT/issues) with the seed, number of voters, rounds, starting money,
+Open an [issue](https://github.com/saikaushikp/CLOUT/issues) with the seed, number of voters, rounds, starting money,
 and whether the engine ran on CPU or GPU.
 
 ---
@@ -121,4 +121,4 @@ Indian Institute of Technology Hyderabad, Multi-Agent Systems course project.
 | Vishank Singh | Web game and web API |
 | B. U. Deekshith Patel | Electorate model, opinion drift, voting |
 
-Clout is released under the [MIT License](https://github.com/saikaushhikp/CLOUT/blob/main/LICENSE).
+Clout is released under the [MIT License](https://github.com/saikaushikp/CLOUT/blob/main/LICENSE).
